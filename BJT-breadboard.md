@@ -22,3 +22,5 @@ Arrangement: Collector (C), Base (B), Emitter (E)
 
 
 <img width="557" height="627" alt="image" src="https://github.com/user-attachments/assets/a0c4a890-c7a4-42bc-a091-6c6c632a1d3c" />
+
+<img width="776" height="616" alt="image" src="https://github.com/user-attachments/assets/26a9ebbd-f20e-4fd7-8e4f-8b93c893d76a" />
