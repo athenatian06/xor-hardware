@@ -9,7 +9,7 @@ XOR gates allow a high output only when at least one input differs. This project
 
 ## 1.2 Applications
 
-In electronics and digital logic, XOR gates are used to compute binary math, flip bits, and check for errors in sequences - lighting up if even one bit is an unexpected value. Hence XOR gates are often used with inverters. For example, detecting the sequence "10101" (decimal value 21) could invert all the 1 bits, and allow a 5-input XOR gate to detect if all inputs are zero/low. More advanced applications include encryption and adders. 
+In electronics and digital logic, XOR gates are used to compute binary math, flip bits, and check for errors in sequences - lighting up if an odd number of bits are high. Hence XOR gates are often used with inverters. For example, detecting the sequence "10101" (decimal value 21) could invert all the 1 bits, and allow a 5-input XOR gate to detect if all inputs are zero/low. More advanced applications include encryption and adders. 
 
 ## 1.3 Features
 
